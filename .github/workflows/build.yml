@@ -147,7 +147,7 @@ jobs:
           mv app/build/outputs/apk/nightly/app-x86_64-nightly.apk mihon-x86_64-r${{ env.COMMIT_COUNT }}.apk
 
       - name: Create release
-        uses: softprops/action-gh-release@b8fc24e13ab96efed5a0dd7ec0e96411a26065e3 # v3.1.0
+        uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5 # v3.1.1
         with:
           tag_name: r${{ env.COMMIT_COUNT }}
           name: Mihon Nightly r${{ env.COMMIT_COUNT }}
